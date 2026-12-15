@@ -1,0 +1,1 @@
+Add genuine screenshots after submitting each solution on your own LeetCode account and receiving an Accepted result. Suggested names: 01-result.png through 08-result.png. No submission screenshots are fabricated or included.
